@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Atlas — an open-world beacon courier adventure</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b2233;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(120% 100% at 50% 0%,#174a63 0%,#0b2233 70%)}
+  canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 24px 80px rgba(0,0,0,.55);background:#79b8c9}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Ember Atlas game canvas"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
